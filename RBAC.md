@@ -17,8 +17,8 @@
 1. Product:admin - The Product Admin role has permissions to create, read, update, and delete resources for the designated product.
 2. Product:creator - The Product Creator role has permissions to create, read, and update resources for the designated product. This role cannot delete a resource. All destructive actions are prohibited.
 3. Product:observer - The Product Observer role has permissions to read given resources for the designated product. This role is read-only.
-* Account roles
-Assign the following account roles to the users who manage your Rackspace customer account:
+###  Account roles
+* Assign the following account roles to the users who manage your Rackspace customer account:
 1. Billing:admin - The Billing Admin role has permissions to create, read, update, and delete billing and payment resources for the designated product.
 2. Billing:observer - The Billing Observer role has permissions to read billing and payment resources for the designated product. This role is read-only.
 
