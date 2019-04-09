@@ -7,21 +7,18 @@ TCP Server:
 `const net = require('net');`
 `const PORT = 1234;`
 `const HOST = 'localhost';`
- 
+
 `class Server {`
  `constructor(port, address) {`
   `this.port = port || PORT;`
   `this.address = address || HOST;`
-  
   `this.init();`
  `}`
  
  `init() {`
   `let server = this;`
- 
   `let onClientConnected = (sock) => {`
- 
-   `let clientName = `${sock.remoteAddress}:${sock.remotePort}`;`
+   `let clientName = \`${sock.remoteAddress}:${sock.remotePort}\`;`
    `console.log(`new client connected: ${clientName}`);`
  
    `sock.on('data', (data) => {`
