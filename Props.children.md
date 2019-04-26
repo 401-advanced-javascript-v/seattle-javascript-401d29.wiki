@@ -16,3 +16,6 @@ This phase is triggered every time state or props change. Like in mounting, `get
 Next `shouldComponentUpdate` runs. Here you can compare old props/state with the new set of props/state. You can determine if your component should re-render or not by returning true or false. This can make your web app more efficient by cutting down on extra re-renders. If shouldComponentUpdate returns false, this update cycle ends.
 
 If not, React re-renders and `getSnapshotBeforeUpdate` runs afterward. This method has limited use as well. React then runs `componentDidUpdate`. Like `componentDidMount`, you can use it to make any async calls or manipulate the DOM.
+
+# Unmounting
+When you remove a component from the DOM, React runs `componentWillUnmount` right before it gets removed. 
