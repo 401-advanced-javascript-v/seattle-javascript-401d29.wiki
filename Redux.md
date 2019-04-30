@@ -41,3 +41,22 @@ const store = createStore();  // an incomplete solution - for now.
 ```
 ## Reducer
 For a Redux reducer, you always return the new state of your application
+initialState is the second argument passed into the createStore function call.
+App.js
+```
+import React, { Component } from "react";
+import HelloWorld from "./HelloWorld";
+import reducer from "./reducers";
+import { createStore } from "redux";  
+
+const initialState = { tech: "React " };
+const store = createStore(reducer, initialState);
+
+class App extends Component {
+ render() {
+   return <HelloWorld tech={this.state.tech}/>
+ }
+ }
+
+export default App;
+```
