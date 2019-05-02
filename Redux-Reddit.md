@@ -10,7 +10,7 @@ import Root from './containers/Root'
 render(<Root />, document.getElementById('root'))
 ```
 
-* Action Creators and Constants
+# Action Creators and Constants
 * actions.js
 ```
 import fetch from 'cross-fetch'
