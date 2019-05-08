@@ -53,3 +53,8 @@ function Example() {
   );
 }
 ```
+# Rules of Hooks
+1. Only call Hooks at the top level. Don’t call Hooks inside loops, conditions, or nested functions.
+2. Only call Hooks from React function components. Don’t call Hooks from regular JavaScript functions. (There is just one other valid place to call Hooks — your own custom Hooks. We’ll learn about them in a moment.)
+# Building Your Own Hooks
+Sometimes, we want to reuse some stateful logic between components. Traditionally, there were two popular solutions to this problem: higher-order components and render props. Custom Hooks let you do this, but without adding more components to your tree.
